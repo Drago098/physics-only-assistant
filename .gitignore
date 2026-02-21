@@ -1,24 +1,19 @@
-#Python
-
+# Python
 venv/
 .venv/
-___pycache___/
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
-__pycache__/
 *.so
 *.egg
 
-#ENV
-
+# Env
 .env
 
-#os
+# OS
 .DS_Store
 
-<<<<<<< HEAD
-/backend/mlruns/
-=======
+# MLflow
+mlruns/
 backend/mlruns/
->>>>>>> b1e1c42 (updated README.md)
