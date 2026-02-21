@@ -17,4 +17,8 @@ __pycache__/
 #os
 .DS_Store
 
+<<<<<<< HEAD
 /backend/mlruns/
+=======
+backend/mlruns/
+>>>>>>> b1e1c42 (updated README.md)

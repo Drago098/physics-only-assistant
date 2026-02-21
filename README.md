@@ -19,5 +19,6 @@ Streamlit----> FastAPI------> Ollama
 * Token control with num_predict
 * Temperature Control 
 * Health Check Endpoint 
+*MLFLOW tracking of metrics per quesry asked by user 
 \\\\\\
 
